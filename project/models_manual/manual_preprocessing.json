@@ -1,0 +1,24 @@
+{
+  "features": [
+    "heart_rate",
+    "sleep_hours",
+    "sleep_quality_score",
+    "steps",
+    "baseline_heart_rate",
+    "hr_delta",
+    "hr_ratio",
+    "sleep_deficit",
+    "activity_score"
+  ],
+  "classes": [
+    "high",
+    "low",
+    "medium"
+  ],
+  "sleep_quality_mapping": {
+    "Плохое": 0.5,
+    "Среднее": 0.72,
+    "Хорошее": 0.88,
+    "Отличное": 0.97
+  }
+}

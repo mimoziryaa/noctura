@@ -1,0 +1,31 @@
+{
+  "class_names": [
+    "high",
+    "low",
+    "medium"
+  ],
+  "train_class_counts": {
+    "high": 87,
+    "low": 482,
+    "medium": 4550
+  },
+  "val_class_counts": {
+    "high": 27,
+    "low": 212,
+    "medium": 1773
+  },
+  "test_class_counts": {
+    "high": 156,
+    "low": 6,
+    "medium": 1740
+  },
+  "lstm_class_weights": {
+    "0": 19.613026819923373,
+    "1": 3.540110650069156,
+    "2": 0.375018315018315
+  },
+  "smote": {
+    "used": 1,
+    "k_neighbors": 5
+  }
+}

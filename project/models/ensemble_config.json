@@ -1,0 +1,23 @@
+{
+  "classes": [
+    "high",
+    "low",
+    "medium"
+  ],
+  "aggregate_features": [
+    "resting_hr",
+    "hrv",
+    "sleep_duration",
+    "sleep_quality_score",
+    "steps",
+    "calories",
+    "avg_hr_24h",
+    "std_hr_24h",
+    "day_night_hr_delta",
+    "hr_baseline",
+    "hr_delta",
+    "hr_ratio"
+  ],
+  "xgboost_weight": 0.5,
+  "lstm_weight": 0.5
+}
